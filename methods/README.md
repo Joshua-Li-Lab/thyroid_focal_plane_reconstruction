@@ -34,6 +34,6 @@ For detection, we sampled three depths per sharpness quartile in each cluster. W
 
 We matched objects one to one at an intersection over union of at least 0.50, with a stricter analysis at 0.75. F1 equals twice the number of matches divided by the total number of objects in the two images. For each detector, we averaged F1 over planes with at least one detection on the acquired image. We separately measured how often a reconstruction produced a detection when the acquired image had none.
 
-Clusters inherited the tumor or normal label of the source slide. Cross-validation kept each slide together. Slides from the same patient could appear in different partitions. We averaged the area under the receiver operating characteristic curve (AUROC) across the three test folds.
+Clusters inherited the tumor or normal label of the source slide. Cross-validation kept each slide together. We averaged the area under the receiver operating characteristic curve (AUROC) across the three test folds.
 
 [Paired statistics](paired_statistics.py) average SSIM and F1 over eligible planes within clusters, clusters within slides, then slides equally. Percentile intervals use 10,000 paired slide resamples within source for SSIM and F1 and within fold and source for AUROC. Predictions remain fixed.
