@@ -2,7 +2,7 @@
 
 Does the method that best reproduces a withheld image also preserve the objects detected on it?
 
-This repository contains selected Python code for comparing six reconstruction methods in thyroid cytology. We retained 13, 26 or 51 planes from each 255-plane stack and compared reconstructed images with the acquired images at the same depths.
+This repository contains Python code for comparing six reconstruction methods in thyroid cytology. We retained 13, 26 or 51 planes from each 255-plane stack and compared reconstructed images with the acquired images at the same depths.
 
 ## Methods
 
@@ -14,4 +14,3 @@ The [analysis notes](methods/README.md) describe the reconstruction inputs, trai
 - [Image similarity and detection agreement](methods/evaluation.py)
 - [Paired comparisons and confidence intervals](methods/paired_statistics.py)
 
-The code is provided for inspection. This release excludes study results, images, individual records, trained weights and the end-to-end training pipeline.
